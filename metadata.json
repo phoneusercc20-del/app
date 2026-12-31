@@ -1,0 +1,6 @@
+{
+  "name": "TwoStream",
+  "description": "Minimal private two-person synchronized video watching PWA for Android with Google Drive, YouTube, direct URL, and WebRTC local file streaming.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

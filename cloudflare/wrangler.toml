@@ -1,0 +1,16 @@
+name = "twostream-sync"
+main = "worker.ts"
+compatibility_date = "2026-01-01"
+
+[durable_objects]
+bindings = [
+  { name = "ROOM_DO", class_name = "RoomDurableObject" }
+]
+
+[[migrations]]
+tag = "v1"
+new_sqlite_classes = ["RoomDurableObject"]
+
+[vars]
+# Optional: set allowed frontend origin (e.g. "https://twostream.pages.dev")
+ALLOWED_ORIGIN = ""
